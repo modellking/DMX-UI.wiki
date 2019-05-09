@@ -5,7 +5,7 @@ Filter wheels, gobo wheels, light source colors (16)
 different fixtures for different channel modes (3)  
 Time dynamic with scrubable timeline (100)  
 fixture grouping (40)  
-Grouping from type (4)  
+Filter Selections (4)  
 Alignment of the fixtures to 3D room positions (20)  
 Save Configs (12)  
   
