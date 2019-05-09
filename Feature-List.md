@@ -1,28 +1,32 @@
-### Absolutes Minimum:
-DMX Ansteuerung per Artnet (4)  
+### Absolute minimum:
+DMX control via Artnet (4)  
 2D Rotation (4)  
-Filterräder, Gobo Räder, Lichtquellen-Farben, (16)  
-verschiedene Fixtures für verschiedene Channalmodi,(3)  
-Zeitdynamic mit scrubbarer Timeline, (100)  
-Gruppierung. d Fix. (40)  
-Gruppierung aus Typ (4)  
-Ausrichtbarkeit der Fix. auf 3D Raumpositionen (20)  
-Configs Speichern (12)  
+Filter wheels, gobo wheels, light source colors, (16)  
+different fixtures for different channel modes,(3)  
+Time dynamic with scrubable timeline, (100)  
+fixture grouping(40)  
+Grouping from type (4)  
+Alignment of the fixtures to 3D room positions (20)  
+Save Configs (12)  
   
-### Jetzt wird’s gut:  
+### It's gonna be all right:
+Hotkeys for easy usage (12)
 Layering (32)  
-Gruppierung Positionen (20)  
-Raumtraversen Snapfunktion für Fixtures (12)  
-Funktionen auf Positionen (Tiefenbegrenzung für staken von Funktionen) (50)  
-Colormanagement (16)  
-Hilfe ButtonTutorial (Funktion, Wiki, Videos) (8)  
+Position grouping (20)  
+Room traverses snap function for fixtures (12)  
+Functions on positions (depth limitation for staking of functions) (50)  
+Color Management (16)  
+Help button tutorial (Function, Wiki, Videos) (8)  
   
-### Kooperation mit anderer Projektgruppe?: 
-Personenpositionstracking? (X)  
+###Cooperation with other project group?: 
+Person position tracking? (X)  
 
 ### Stretch Goals:  
-Parameteranimation durch Funktion beschreiben (50)  
-Defaulfunktion/Beispielscene (12)  
-MIDI-Clocks (20)  
-Joystick Unterstützung (12)  
-Gruppierung Effekte (spiegeln duplizieren…) (10+)  
+Describe parameter animation by function (50)  
+Default function/example scene (12)  
+MIDI Clocks (20)  
+Joystick support (12)  
+Group effects (mirror duplicate...) (10+)  
+
+
+Translated with www.DeepL.com/Translator
