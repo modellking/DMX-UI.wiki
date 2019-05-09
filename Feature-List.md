@@ -9,7 +9,7 @@ Grouping from type (4)
 Alignment of the fixtures to 3D room positions (20)  
 Save Configs (12)  
   
-### It's gonna be all right:
+### actually a nice product:
 Hotkeys for easy usage (12)
 Layering (32)  
 Position grouping (20)  
