@@ -13,10 +13,23 @@ Format definition:
 
 ### Stage - .*(.DMXUI)?.stage.json
 Semantic Info contained:
+1. Position of Objects
+2. Groups existing within the Stage
+3. Fixtures (Type, Setup)
+4. Interfaces (Type, Setup)
+5. 3D-Positions
+
 Format definition:
 (Based on JSON)
+...
 
 ### Show - .*(.DMXUI)?.show.json
 Semantic Info contained:
+1. Subsections
+2. Keyframes
+3. Clocks
+4. Parameter / Position Links
+
 Format definition:
 (Based on JSON)
+...
