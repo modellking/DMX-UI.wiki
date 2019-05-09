@@ -1,0 +1,1 @@
+The standard testing environment for this project has one universe with 10 "PicoWash 40 Quad LED" and 5 "MH-X25 LED Spot Moving Head"  
