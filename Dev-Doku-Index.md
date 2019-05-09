@@ -1,10 +1,6 @@
 Create own Fixtures  
 Project architecture  
-Fileformats:
-Fixtures
-Stages
-Interfaces
-Shows
+[[File Formats]]
 
 Backend -> Frontend
 Interfaces
