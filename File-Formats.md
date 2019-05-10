@@ -7,10 +7,6 @@ Semantic Info contained:
 4. Channel mapping
 5. Default open state
 
-Format definition:
-(Based on JSON)
-...
-
 ### Stage - .*(.DMXUI)?.stage.json
 Semantic Info contained:
 1. Position of Objects
@@ -19,17 +15,9 @@ Semantic Info contained:
 4. Interfaces (Type, Setup)
 5. 3D-Positions
 
-Format definition:
-(Based on JSON)
-...
-
 ### Show - .*(.DMXUI)?.show.json
 Semantic Info contained:
 1. Subsections
 2. Keyframes
 3. Clocks
 4. Parameter / Position Links
-
-Format definition:
-(Based on JSON)
-...
